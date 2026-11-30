@@ -1,5 +1,14 @@
 # Changelog
 
+## [v0.5.0](https://github.com/runapi-ai/kling/releases/tag/v0.5.0) - 2026-11-30
+
+### Added
+- Support Kling 4.0 standard, series, ecommerce, and webpage images with ordered image results.
+
+### Changed
+- Add Kling 4.0 keyframe and reference-to-video model references to the Kling SDK skill.
+
+
 ## [v0.4.0](https://github.com/runapi-ai/kling/releases/tag/v0.4.0) - 2026-10-15
 
 ### Changed
