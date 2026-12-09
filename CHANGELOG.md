@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.5.1](https://github.com/runapi-ai/kling/releases/tag/v0.5.1) - 2026-12-09
+
+### Fixed
+- Fix the Kling 4.0 image action name from text_to_image to text-to-image in skill invariants.
+
+
 ## [v0.5.0](https://github.com/runapi-ai/kling/releases/tag/v0.5.0) - 2026-11-30
 
 ### Added
